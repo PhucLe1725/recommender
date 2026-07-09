@@ -1,0 +1,28 @@
+category_id,category_name,parent_id
+1,Văn phòng phẩm,
+2,Đồ dùng học sinh,
+3,Sách giáo khoa,
+4,Bút,1.0
+5,Sổ,1.0
+6,Đồ dùng văn phòng,1.0
+7,Giấy Văn Phòng,1.0
+100,Bút bi - Bút gel - Bút semi gel,4.0
+101,Bút Chì,4.0
+102,Bút Ký Cao Cấp,4.0
+103,Bút Highlight,4.0
+104,Bút Dạ Bảng,4.0
+105,Bút xóa,4.0
+106,Sổ Bìa Da,5.0
+107,Sổ Bìa Còng,5.0
+108,Sổ Lò Xo,5.0
+109,Sổ Bìa Bồi,5.0
+110,Vở Học Sinh,2.0
+111,Bút Học Sinh,2.0
+112,Dụng cụ học tập,2.0
+113,Họa Phẩm,2.0
+114,Sách thiếu nhi,2.0
+115,Balo - Túi Cặp,2.0
+153,Sách thiếu nhi,3.0
+154,Sách giáo khoa phổ thông,3.0
+156,Sách tham khảo,3.0
+158,Sách kỹ năng sống,3.0

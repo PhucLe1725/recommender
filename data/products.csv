@@ -1,0 +1,378 @@
+﻿product_id,category_id,name,price,brand,stock,avg_rating,review_count,category_name,parent_id,price_tier,category_depth
+1,100,Bút bi Hồng Hà #001,2700.0,HỒNG HÀ,154,3.9,129,Bút bi - Bút gel - Bút semi gel,4.0,tier_1_budget,2
+2,100,Bút bi Hồng Hà #002,8800.0,HỒNG HÀ,17,3.2,209,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+3,100,Bút bi Hồng Hà #003,6200.0,HỒNG HÀ,195,4.5,215,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+4,100,Bút bi Hồng Hà #004,8200.0,HỒNG HÀ,102,3.9,38,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+5,100,Bút bi Hồng Hà #005,6000.0,HỒNG HÀ,74,4.9,234,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+6,100,Bút bi Hồng Hà #006,7100.0,HỒNG HÀ,80,3.9,246,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+7,100,Bút bi Hồng Hà #007,5600.0,HỒNG HÀ,45,4.1,266,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+8,100,Bút bi Hồng Hà #008,2500.0,HỒNG HÀ,171,4.3,248,Bút bi - Bút gel - Bút semi gel,4.0,tier_1_budget,2
+9,100,Bút bi Hồng Hà #009,3300.0,HỒNG HÀ,151,3.7,20,Bút bi - Bút gel - Bút semi gel,4.0,tier_1_budget,2
+10,100,Bút bi Hồng Hà #010,9700.0,HỒNG HÀ,89,4.6,267,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+11,100,Bút bi Hồng Hà #011,8000.0,HỒNG HÀ,38,3.9,149,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+12,100,Bút bi Hồng Hà #012,2300.0,HỒNG HÀ,109,4.4,46,Bút bi - Bút gel - Bút semi gel,4.0,tier_1_budget,2
+13,100,Bút bi Hồng Hà #013,9300.0,HỒNG HÀ,148,4.9,123,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+14,100,Bút gel GP #001,6600.0,HỒNG HÀ,181,3.9,111,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+15,100,Bút gel GP #002,10300.0,HỒNG HÀ,37,3.3,205,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+16,100,Bút gel GP #003,7800.0,HỒNG HÀ,66,4.3,68,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+17,100,Bút gel GP #004,11500.0,HỒNG HÀ,87,4.7,188,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+18,100,Bút gel GP #005,9600.0,HỒNG HÀ,19,4.7,93,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+19,100,Bút gel GP #006,7400.0,HỒNG HÀ,160,3.8,269,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+20,100,Bút gel GP #007,6300.0,HỒNG HÀ,47,3.3,204,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+21,100,Bút gel GP #008,10600.0,HỒNG HÀ,39,3.0,239,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+22,100,Bút gel GP #009,10200.0,HỒNG HÀ,156,4.4,199,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+23,100,Bút gel GP #010,6200.0,HỒNG HÀ,156,3.9,151,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+24,100,Bút gel GP #011,8500.0,HỒNG HÀ,7,3.2,41,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+25,100,Bút gel GP #012,7500.0,HỒNG HÀ,133,3.9,256,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+26,100,Bút gel GP #013,8500.0,HỒNG HÀ,15,4.3,229,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+27,100,Bút semi gel #001,7800.0,HỒNG HÀ,110,4.1,238,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+28,100,Bút semi gel #002,6500.0,HỒNG HÀ,120,3.9,9,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+29,100,Bút semi gel #003,9900.0,HỒNG HÀ,42,3.8,297,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+30,100,Bút semi gel #004,9200.0,HỒNG HÀ,6,3.1,70,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+31,100,Bút semi gel #005,9200.0,HỒNG HÀ,56,3.6,130,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+32,100,Bút semi gel #006,8300.0,HỒNG HÀ,25,4.6,167,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+33,100,Bút semi gel #007,9900.0,HỒNG HÀ,132,3.8,125,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+34,100,Bút semi gel #008,9000.0,HỒNG HÀ,64,3.0,50,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+35,100,Bút semi gel #009,5500.0,HỒNG HÀ,18,4.4,209,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+36,100,Bút semi gel #010,7300.0,HỒNG HÀ,143,4.0,48,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+37,100,Bút semi gel #011,9600.0,HỒNG HÀ,30,4.4,148,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+38,100,Bút semi gel #012,7200.0,HỒNG HÀ,33,3.6,114,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+39,100,Bút semi gel #013,8400.0,HỒNG HÀ,126,3.7,287,Bút bi - Bút gel - Bút semi gel,4.0,tier_2_low,2
+40,101,Bút chì gỗ HB #001,2200.0,HỒNG HÀ,68,4.9,35,Bút Chì,4.0,tier_1_budget,2
+41,101,Bút chì gỗ HB #002,3000.0,HỒNG HÀ,181,4.4,137,Bút Chì,4.0,tier_1_budget,2
+42,101,Bút chì gỗ HB #003,2700.0,HỒNG HÀ,152,4.6,290,Bút Chì,4.0,tier_1_budget,2
+43,101,Bút chì gỗ HB #004,2700.0,HỒNG HÀ,143,3.9,221,Bút Chì,4.0,tier_1_budget,2
+44,101,Bút chì gỗ HB #005,2800.0,HỒNG HÀ,15,4.8,28,Bút Chì,4.0,tier_1_budget,2
+45,101,Bút chì gỗ HB #006,2300.0,HỒNG HÀ,91,3.4,216,Bút Chì,4.0,tier_1_budget,2
+46,101,Bút chì gỗ HB #007,2900.0,HỒNG HÀ,161,3.4,173,Bút Chì,4.0,tier_1_budget,2
+47,101,Bút chì gỗ HB #008,3300.0,HỒNG HÀ,171,4.5,147,Bút Chì,4.0,tier_1_budget,2
+48,101,Bút chì gỗ HB #009,4100.0,HỒNG HÀ,132,4.3,129,Bút Chì,4.0,tier_1_budget,2
+49,101,Bút chì gỗ HB #010,2400.0,HỒNG HÀ,116,4.3,188,Bút Chì,4.0,tier_1_budget,2
+50,101,Bút chì gỗ HB #011,2200.0,HỒNG HÀ,151,3.1,124,Bút Chì,4.0,tier_1_budget,2
+51,101,Bút chì gỗ HB #012,2500.0,HỒNG HÀ,98,3.7,198,Bút Chì,4.0,tier_1_budget,2
+52,101,Bút chì gỗ HB #013,2400.0,HỒNG HÀ,135,4.2,31,Bút Chì,4.0,tier_1_budget,2
+53,101,Bút chì 2B #001,4300.0,HỒNG HÀ,34,4.9,296,Bút Chì,4.0,tier_1_budget,2
+54,101,Bút chì 2B #002,3700.0,HỒNG HÀ,89,4.2,104,Bút Chì,4.0,tier_1_budget,2
+55,101,Bút chì 2B #003,2800.0,HỒNG HÀ,4,4.9,125,Bút Chì,4.0,tier_1_budget,2
+56,101,Bút chì 2B #004,3400.0,HỒNG HÀ,93,3.2,234,Bút Chì,4.0,tier_1_budget,2
+57,101,Bút chì 2B #005,2800.0,HỒNG HÀ,97,4.0,132,Bút Chì,4.0,tier_1_budget,2
+58,101,Bút chì 2B #006,4800.0,HỒNG HÀ,32,3.9,171,Bút Chì,4.0,tier_1_budget,2
+59,101,Bút chì 2B #007,4400.0,HỒNG HÀ,53,3.7,163,Bút Chì,4.0,tier_1_budget,2
+60,101,Bút chì 2B #008,3500.0,HỒNG HÀ,169,3.0,131,Bút Chì,4.0,tier_1_budget,2
+61,101,Bút chì 2B #009,3000.0,HỒNG HÀ,165,4.8,162,Bút Chì,4.0,tier_1_budget,2
+62,101,Bút chì 2B #010,2400.0,HỒNG HÀ,60,3.2,166,Bút Chì,4.0,tier_1_budget,2
+63,101,Bút chì 2B #011,3900.0,HỒNG HÀ,134,3.6,73,Bút Chì,4.0,tier_1_budget,2
+64,101,Bút chì 2B #012,3900.0,HỒNG HÀ,146,4.5,218,Bút Chì,4.0,tier_1_budget,2
+65,101,Bút chì 2B #013,2900.0,HỒNG HÀ,21,4.8,292,Bút Chì,4.0,tier_1_budget,2
+66,101,Bút chì kim #001,8800.0,HỒNG HÀ,47,4.1,11,Bút Chì,4.0,tier_2_low,2
+67,101,Bút chì kim #002,11300.0,HỒNG HÀ,74,4.7,138,Bút Chì,4.0,tier_2_low,2
+68,101,Bút chì kim #003,13400.0,HỒNG HÀ,192,4.9,95,Bút Chì,4.0,tier_2_low,2
+69,101,Bút chì kim #004,12000.0,HỒNG HÀ,58,4.0,271,Bút Chì,4.0,tier_2_low,2
+70,101,Bút chì kim #005,9000.0,HỒNG HÀ,198,3.3,280,Bút Chì,4.0,tier_2_low,2
+71,101,Bút chì kim #006,11200.0,HỒNG HÀ,8,3.9,290,Bút Chì,4.0,tier_2_low,2
+72,101,Bút chì kim #007,14900.0,HỒNG HÀ,30,4.5,267,Bút Chì,4.0,tier_2_low,2
+73,101,Bút chì kim #008,13700.0,HỒNG HÀ,178,4.8,34,Bút Chì,4.0,tier_2_low,2
+74,101,Bút chì kim #009,11100.0,HỒNG HÀ,93,4.5,94,Bút Chì,4.0,tier_2_low,2
+75,101,Bút chì kim #010,9600.0,HỒNG HÀ,132,3.7,265,Bút Chì,4.0,tier_2_low,2
+76,101,Bút chì kim #011,7700.0,HỒNG HÀ,147,3.5,224,Bút Chì,4.0,tier_2_low,2
+77,101,Bút chì kim #012,7000.0,HỒNG HÀ,187,3.5,9,Bút Chì,4.0,tier_2_low,2
+78,101,Bút chì kim #013,7900.0,HỒNG HÀ,13,3.3,249,Bút Chì,4.0,tier_2_low,2
+79,102,Bút ký cao cấp #001,286600.0,HỒNG HÀ,35,4.2,215,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+80,102,Bút ký cao cấp #002,318600.0,HỒNG HÀ,8,3.6,58,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+81,102,Bút ký cao cấp #003,349500.0,HỒNG HÀ,155,4.9,149,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+82,102,Bút ký cao cấp #004,225100.0,HỒNG HÀ,86,3.0,43,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+83,102,Bút ký cao cấp #005,143500.0,HỒNG HÀ,45,3.3,5,Bút Ký Cao Cấp,4.0,tier_4_high,2
+84,102,Bút ký cao cấp #006,269400.0,HỒNG HÀ,193,4.0,36,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+85,102,Bút ký cao cấp #007,331800.0,HỒNG HÀ,138,4.2,125,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+86,102,Bút ký cao cấp #008,149900.0,HỒNG HÀ,172,4.4,241,Bút Ký Cao Cấp,4.0,tier_4_high,2
+87,102,Bút ký cao cấp #009,121000.0,HỒNG HÀ,147,3.3,130,Bút Ký Cao Cấp,4.0,tier_4_high,2
+88,102,Bút ký cao cấp #010,130900.0,HỒNG HÀ,113,3.8,278,Bút Ký Cao Cấp,4.0,tier_4_high,2
+89,102,Bút ký cao cấp #011,343200.0,HỒNG HÀ,60,4.0,152,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+90,102,Bút ký cao cấp #012,265700.0,HỒNG HÀ,62,3.6,286,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+91,102,Bút ký cao cấp #013,340000.0,HỒNG HÀ,184,3.0,179,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+92,102,Bút máy Kim Tinh #001,311000.0,HỒNG HÀ,29,3.2,190,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+93,102,Bút máy Kim Tinh #002,344600.0,HỒNG HÀ,28,3.8,1,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+94,102,Bút máy Kim Tinh #003,393200.0,HỒNG HÀ,33,4.9,178,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+95,102,Bút máy Kim Tinh #004,347600.0,HỒNG HÀ,160,3.9,190,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+96,102,Bút máy Kim Tinh #005,356900.0,HỒNG HÀ,169,3.2,5,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+97,102,Bút máy Kim Tinh #006,257500.0,HỒNG HÀ,165,4.6,138,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+98,102,Bút máy Kim Tinh #007,246500.0,HỒNG HÀ,66,4.2,159,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+99,102,Bút máy Kim Tinh #008,386600.0,HỒNG HÀ,173,4.2,86,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+100,102,Bút máy Kim Tinh #009,282500.0,HỒNG HÀ,23,3.9,112,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+101,102,Bút máy Kim Tinh #010,222700.0,HỒNG HÀ,130,4.7,82,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+102,102,Bút máy Kim Tinh #011,290700.0,HỒNG HÀ,106,3.5,74,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+103,102,Bút máy Kim Tinh #012,398900.0,HỒNG HÀ,149,4.6,287,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+104,102,Bút máy Kim Tinh #013,221000.0,HỒNG HÀ,176,4.2,19,Bút Ký Cao Cấp,4.0,tier_5_premium,2
+105,103,Bút dạ quang #001,4800.0,HỒNG HÀ,29,4.6,95,Bút Highlight,4.0,tier_1_budget,2
+106,103,Bút dạ quang #002,4400.0,HỒNG HÀ,184,4.8,43,Bút Highlight,4.0,tier_1_budget,2
+107,103,Bút dạ quang #003,6700.0,HỒNG HÀ,33,3.6,173,Bút Highlight,4.0,tier_2_low,2
+108,103,Bút dạ quang #004,3200.0,HỒNG HÀ,91,3.0,34,Bút Highlight,4.0,tier_1_budget,2
+109,103,Bút dạ quang #005,7600.0,HỒNG HÀ,11,3.3,249,Bút Highlight,4.0,tier_2_low,2
+110,103,Bút dạ quang #006,2400.0,HỒNG HÀ,85,4.4,177,Bút Highlight,4.0,tier_1_budget,2
+111,103,Bút dạ quang #007,8400.0,HỒNG HÀ,78,3.6,295,Bút Highlight,4.0,tier_2_low,2
+112,103,Bút dạ quang #008,6000.0,HỒNG HÀ,147,4.7,262,Bút Highlight,4.0,tier_2_low,2
+113,103,Bút dạ quang #009,6200.0,HỒNG HÀ,8,3.4,266,Bút Highlight,4.0,tier_2_low,2
+114,103,Bút dạ quang #010,3800.0,HỒNG HÀ,45,4.1,74,Bút Highlight,4.0,tier_1_budget,2
+115,103,Bút dạ quang #011,9500.0,HỒNG HÀ,83,3.1,2,Bút Highlight,4.0,tier_2_low,2
+116,103,Bút dạ quang #012,4900.0,HỒNG HÀ,185,3.2,157,Bút Highlight,4.0,tier_1_budget,2
+117,103,Bút dạ quang #013,2700.0,HỒNG HÀ,166,3.1,121,Bút Highlight,4.0,tier_1_budget,2
+118,103,Bút highlight pastel #001,7500.0,HỒNG HÀ,137,4.7,29,Bút Highlight,4.0,tier_2_low,2
+119,103,Bút highlight pastel #002,6900.0,HỒNG HÀ,180,5.0,96,Bút Highlight,4.0,tier_2_low,2
+120,103,Bút highlight pastel #003,6900.0,HỒNG HÀ,115,4.3,233,Bút Highlight,4.0,tier_2_low,2
+121,103,Bút highlight pastel #004,5800.0,HỒNG HÀ,155,3.3,247,Bút Highlight,4.0,tier_2_low,2
+122,103,Bút highlight pastel #005,5400.0,HỒNG HÀ,64,4.7,154,Bút Highlight,4.0,tier_2_low,2
+123,103,Bút highlight pastel #006,7000.0,HỒNG HÀ,92,3.8,205,Bút Highlight,4.0,tier_2_low,2
+124,103,Bút highlight pastel #007,6000.0,HỒNG HÀ,49,3.3,79,Bút Highlight,4.0,tier_2_low,2
+125,103,Bút highlight pastel #008,4800.0,HỒNG HÀ,95,3.8,181,Bút Highlight,4.0,tier_1_budget,2
+126,103,Bút highlight pastel #009,3700.0,HỒNG HÀ,67,3.7,110,Bút Highlight,4.0,tier_1_budget,2
+127,103,Bút highlight pastel #010,6500.0,HỒNG HÀ,65,3.8,54,Bút Highlight,4.0,tier_2_low,2
+128,103,Bút highlight pastel #011,6200.0,HỒNG HÀ,47,4.9,89,Bút Highlight,4.0,tier_2_low,2
+129,103,Bút highlight pastel #012,6100.0,HỒNG HÀ,183,4.0,231,Bút Highlight,4.0,tier_2_low,2
+130,103,Bút highlight pastel #013,4300.0,HỒNG HÀ,92,4.7,160,Bút Highlight,4.0,tier_1_budget,2
+131,104,Bút dạ bảng #001,8400.0,HỒNG HÀ,130,4.6,165,Bút Dạ Bảng,4.0,tier_2_low,2
+132,104,Bút dạ bảng #002,8700.0,HỒNG HÀ,153,3.6,189,Bút Dạ Bảng,4.0,tier_2_low,2
+133,104,Bút dạ bảng #003,6200.0,HỒNG HÀ,146,3.4,179,Bút Dạ Bảng,4.0,tier_2_low,2
+134,104,Bút dạ bảng #004,9800.0,HỒNG HÀ,100,3.3,258,Bút Dạ Bảng,4.0,tier_2_low,2
+135,104,Bút dạ bảng #005,11600.0,HỒNG HÀ,122,3.2,186,Bút Dạ Bảng,4.0,tier_2_low,2
+136,104,Bút dạ bảng #006,10000.0,HỒNG HÀ,116,4.9,25,Bút Dạ Bảng,4.0,tier_2_low,2
+137,104,Bút dạ bảng #007,10000.0,HỒNG HÀ,27,4.9,50,Bút Dạ Bảng,4.0,tier_2_low,2
+138,104,Bút dạ bảng #008,10600.0,HỒNG HÀ,81,4.6,178,Bút Dạ Bảng,4.0,tier_2_low,2
+139,104,Bút dạ bảng #009,11900.0,HỒNG HÀ,159,4.9,27,Bút Dạ Bảng,4.0,tier_2_low,2
+140,104,Bút dạ bảng #010,6700.0,HỒNG HÀ,144,3.2,177,Bút Dạ Bảng,4.0,tier_2_low,2
+141,104,Bút dạ bảng #011,8600.0,HỒNG HÀ,123,3.3,38,Bút Dạ Bảng,4.0,tier_2_low,2
+142,104,Bút dạ bảng #012,8900.0,HỒNG HÀ,1,3.9,171,Bút Dạ Bảng,4.0,tier_2_low,2
+143,104,Bút dạ bảng #013,9700.0,HỒNG HÀ,104,4.5,276,Bút Dạ Bảng,4.0,tier_2_low,2
+144,105,Bút xóa #001,21500.0,HỒNG HÀ,103,4.2,147,Bút xóa,4.0,tier_3_mid,2
+145,105,Bút xóa #002,10300.0,HỒNG HÀ,186,3.2,235,Bút xóa,4.0,tier_2_low,2
+146,105,Bút xóa #003,9900.0,HỒNG HÀ,144,4.3,26,Bút xóa,4.0,tier_2_low,2
+147,105,Bút xóa #004,20300.0,HỒNG HÀ,83,4.5,62,Bút xóa,4.0,tier_3_mid,2
+148,105,Bút xóa #005,19400.0,HỒNG HÀ,146,4.8,100,Bút xóa,4.0,tier_3_mid,2
+149,105,Bút xóa #006,21800.0,HỒNG HÀ,152,3.5,238,Bút xóa,4.0,tier_3_mid,2
+150,105,Bút xóa #007,14100.0,HỒNG HÀ,106,3.3,94,Bút xóa,4.0,tier_2_low,2
+151,105,Bút xóa #008,24300.0,HỒNG HÀ,29,4.9,166,Bút xóa,4.0,tier_3_mid,2
+152,105,Bút xóa #009,15400.0,HỒNG HÀ,147,4.5,114,Bút xóa,4.0,tier_3_mid,2
+153,105,Bút xóa #010,10900.0,HỒNG HÀ,110,4.9,108,Bút xóa,4.0,tier_2_low,2
+154,105,Bút xóa #011,21200.0,HỒNG HÀ,122,3.8,143,Bút xóa,4.0,tier_3_mid,2
+155,105,Bút xóa #012,19000.0,HỒNG HÀ,197,4.4,253,Bút xóa,4.0,tier_3_mid,2
+156,105,Bút xóa #013,24100.0,HỒNG HÀ,84,4.7,35,Bút xóa,4.0,tier_3_mid,2
+157,106,Sổ da CK #001,82000.0,HỒNG HÀ,127,3.2,143,Sổ Bìa Da,5.0,tier_4_high,2
+158,106,Sổ da CK #002,63200.0,HỒNG HÀ,6,3.0,205,Sổ Bìa Da,5.0,tier_4_high,2
+159,106,Sổ da CK #003,31200.0,HỒNG HÀ,90,4.7,129,Sổ Bìa Da,5.0,tier_3_mid,2
+160,106,Sổ da CK #004,44100.0,HỒNG HÀ,193,3.9,137,Sổ Bìa Da,5.0,tier_3_mid,2
+161,106,Sổ da CK #005,25700.0,HỒNG HÀ,60,4.8,221,Sổ Bìa Da,5.0,tier_3_mid,2
+162,106,Sổ da CK #006,75700.0,HỒNG HÀ,108,5.0,33,Sổ Bìa Da,5.0,tier_4_high,2
+163,106,Sổ da CK #007,27800.0,HỒNG HÀ,175,3.6,233,Sổ Bìa Da,5.0,tier_3_mid,2
+164,106,Sổ da CK #008,79300.0,HỒNG HÀ,8,5.0,31,Sổ Bìa Da,5.0,tier_4_high,2
+165,106,Sổ da CK #009,26500.0,HỒNG HÀ,133,4.3,186,Sổ Bìa Da,5.0,tier_3_mid,2
+166,106,Sổ da CK #010,30800.0,HỒNG HÀ,136,3.1,269,Sổ Bìa Da,5.0,tier_3_mid,2
+167,106,Sổ da CK #011,40900.0,HỒNG HÀ,48,3.3,256,Sổ Bìa Da,5.0,tier_3_mid,2
+168,106,Sổ da CK #012,75400.0,HỒNG HÀ,161,4.8,59,Sổ Bìa Da,5.0,tier_4_high,2
+169,106,Sổ da CK #013,43700.0,HỒNG HÀ,131,3.1,1,Sổ Bìa Da,5.0,tier_3_mid,2
+170,107,Sổ bìa còng Business #001,80600.0,HỒNG HÀ,31,4.2,15,Sổ Bìa Còng,5.0,tier_4_high,2
+171,107,Sổ bìa còng Business #002,197600.0,HỒNG HÀ,160,3.5,86,Sổ Bìa Còng,5.0,tier_5_premium,2
+172,107,Sổ bìa còng Business #003,181900.0,HỒNG HÀ,48,4.6,17,Sổ Bìa Còng,5.0,tier_5_premium,2
+173,107,Sổ bìa còng Business #004,196100.0,HỒNG HÀ,185,4.5,253,Sổ Bìa Còng,5.0,tier_5_premium,2
+174,107,Sổ bìa còng Business #005,163700.0,HỒNG HÀ,163,3.1,251,Sổ Bìa Còng,5.0,tier_5_premium,2
+175,107,Sổ bìa còng Business #006,134700.0,HỒNG HÀ,40,3.2,209,Sổ Bìa Còng,5.0,tier_4_high,2
+176,107,Sổ bìa còng Business #007,140500.0,HỒNG HÀ,107,4.3,223,Sổ Bìa Còng,5.0,tier_4_high,2
+177,107,Sổ bìa còng Business #008,90300.0,HỒNG HÀ,170,3.3,243,Sổ Bìa Còng,5.0,tier_4_high,2
+178,107,Sổ bìa còng Business #009,168100.0,HỒNG HÀ,10,3.5,57,Sổ Bìa Còng,5.0,tier_5_premium,2
+179,107,Sổ bìa còng Business #010,91900.0,HỒNG HÀ,141,5.0,224,Sổ Bìa Còng,5.0,tier_4_high,2
+180,107,Sổ bìa còng Business #011,153300.0,HỒNG HÀ,101,4.2,16,Sổ Bìa Còng,5.0,tier_5_premium,2
+181,107,Sổ bìa còng Business #012,80500.0,HỒNG HÀ,8,4.8,137,Sổ Bìa Còng,5.0,tier_4_high,2
+182,107,Sổ bìa còng Business #013,165100.0,HỒNG HÀ,82,3.2,51,Sổ Bìa Còng,5.0,tier_5_premium,2
+183,108,Sổ lò xo #001,41900.0,HỒNG HÀ,36,5.0,177,Sổ Lò Xo,5.0,tier_3_mid,2
+184,108,Sổ lò xo #002,31000.0,HỒNG HÀ,108,4.3,235,Sổ Lò Xo,5.0,tier_3_mid,2
+185,108,Sổ lò xo #003,45500.0,HỒNG HÀ,114,3.3,74,Sổ Lò Xo,5.0,tier_3_mid,2
+186,108,Sổ lò xo #004,48100.0,HỒNG HÀ,108,4.2,90,Sổ Lò Xo,5.0,tier_3_mid,2
+187,108,Sổ lò xo #005,33800.0,HỒNG HÀ,139,4.3,132,Sổ Lò Xo,5.0,tier_3_mid,2
+188,108,Sổ lò xo #006,47900.0,HỒNG HÀ,31,4.0,44,Sổ Lò Xo,5.0,tier_3_mid,2
+189,108,Sổ lò xo #007,39100.0,HỒNG HÀ,80,3.9,38,Sổ Lò Xo,5.0,tier_3_mid,2
+190,108,Sổ lò xo #008,19100.0,HỒNG HÀ,194,3.6,40,Sổ Lò Xo,5.0,tier_3_mid,2
+191,108,Sổ lò xo #009,18200.0,HỒNG HÀ,60,3.9,235,Sổ Lò Xo,5.0,tier_3_mid,2
+192,108,Sổ lò xo #010,36300.0,HỒNG HÀ,80,3.8,190,Sổ Lò Xo,5.0,tier_3_mid,2
+193,108,Sổ lò xo #011,20300.0,HỒNG HÀ,81,3.4,284,Sổ Lò Xo,5.0,tier_3_mid,2
+194,108,Sổ lò xo #012,35500.0,HỒNG HÀ,120,3.1,95,Sổ Lò Xo,5.0,tier_3_mid,2
+195,108,Sổ lò xo #013,25400.0,HỒNG HÀ,83,3.9,44,Sổ Lò Xo,5.0,tier_3_mid,2
+196,109,Sổ bìa bồi A4 #001,30600.0,HỒNG HÀ,19,4.1,171,Sổ Bìa Bồi,5.0,tier_3_mid,2
+197,109,Sổ bìa bồi A4 #002,39700.0,HỒNG HÀ,140,4.3,176,Sổ Bìa Bồi,5.0,tier_3_mid,2
+198,109,Sổ bìa bồi A4 #003,41300.0,HỒNG HÀ,123,4.6,94,Sổ Bìa Bồi,5.0,tier_3_mid,2
+199,109,Sổ bìa bồi A4 #004,33500.0,HỒNG HÀ,109,3.9,158,Sổ Bìa Bồi,5.0,tier_3_mid,2
+200,109,Sổ bìa bồi A4 #005,40600.0,HỒNG HÀ,105,4.0,108,Sổ Bìa Bồi,5.0,tier_3_mid,2
+201,109,Sổ bìa bồi A4 #006,45200.0,HỒNG HÀ,147,4.8,38,Sổ Bìa Bồi,5.0,tier_3_mid,2
+202,109,Sổ bìa bồi A4 #007,48000.0,HỒNG HÀ,170,4.0,151,Sổ Bìa Bồi,5.0,tier_3_mid,2
+203,109,Sổ bìa bồi A4 #008,31700.0,HỒNG HÀ,159,3.6,155,Sổ Bìa Bồi,5.0,tier_3_mid,2
+204,109,Sổ bìa bồi A4 #009,45900.0,HỒNG HÀ,76,3.2,148,Sổ Bìa Bồi,5.0,tier_3_mid,2
+205,109,Sổ bìa bồi A4 #010,26300.0,HỒNG HÀ,14,4.7,246,Sổ Bìa Bồi,5.0,tier_3_mid,2
+206,109,Sổ bìa bồi A4 #011,26300.0,HỒNG HÀ,15,3.7,84,Sổ Bìa Bồi,5.0,tier_3_mid,2
+207,109,Sổ bìa bồi A4 #012,37100.0,HỒNG HÀ,34,3.6,19,Sổ Bìa Bồi,5.0,tier_3_mid,2
+208,109,Sổ bìa bồi A4 #013,43500.0,HỒNG HÀ,180,4.7,4,Sổ Bìa Bồi,5.0,tier_3_mid,2
+209,110,Vở ô ly học sinh #001,19100.0,HỒNG HÀ,171,3.7,212,Vở Học Sinh,2.0,tier_3_mid,2
+210,110,Vở ô ly học sinh #002,8000.0,HỒNG HÀ,47,3.2,180,Vở Học Sinh,2.0,tier_2_low,2
+211,110,Vở ô ly học sinh #003,15100.0,HỒNG HÀ,72,4.9,22,Vở Học Sinh,2.0,tier_3_mid,2
+212,110,Vở ô ly học sinh #004,24900.0,HỒNG HÀ,89,3.6,231,Vở Học Sinh,2.0,tier_3_mid,2
+213,110,Vở ô ly học sinh #005,20400.0,HỒNG HÀ,137,4.4,225,Vở Học Sinh,2.0,tier_3_mid,2
+214,110,Vở ô ly học sinh #006,12700.0,HỒNG HÀ,185,3.0,192,Vở Học Sinh,2.0,tier_2_low,2
+215,110,Vở ô ly học sinh #007,18400.0,HỒNG HÀ,41,4.1,140,Vở Học Sinh,2.0,tier_3_mid,2
+216,110,Vở ô ly học sinh #008,8200.0,HỒNG HÀ,142,4.7,49,Vở Học Sinh,2.0,tier_2_low,2
+217,110,Vở ô ly học sinh #009,23400.0,HỒNG HÀ,197,4.1,60,Vở Học Sinh,2.0,tier_3_mid,2
+218,110,Vở ô ly học sinh #010,21700.0,HỒNG HÀ,160,3.3,297,Vở Học Sinh,2.0,tier_3_mid,2
+219,110,Vở ô ly học sinh #011,15000.0,HỒNG HÀ,89,3.8,98,Vở Học Sinh,2.0,tier_2_low,2
+220,110,Vở ô ly học sinh #012,6600.0,HỒNG HÀ,167,3.9,226,Vở Học Sinh,2.0,tier_2_low,2
+221,110,Vở ô ly học sinh #013,14500.0,HỒNG HÀ,93,3.3,91,Vở Học Sinh,2.0,tier_2_low,2
+222,110,Vở tập học sinh #001,6800.0,HỒNG HÀ,48,3.1,272,Vở Học Sinh,2.0,tier_2_low,2
+223,110,Vở tập học sinh #002,14100.0,HỒNG HÀ,46,3.6,58,Vở Học Sinh,2.0,tier_2_low,2
+224,110,Vở tập học sinh #003,11800.0,HỒNG HÀ,199,4.0,175,Vở Học Sinh,2.0,tier_2_low,2
+225,110,Vở tập học sinh #004,4200.0,HỒNG HÀ,16,3.5,252,Vở Học Sinh,2.0,tier_1_budget,2
+226,110,Vở tập học sinh #005,17400.0,HỒNG HÀ,170,4.3,191,Vở Học Sinh,2.0,tier_3_mid,2
+227,110,Vở tập học sinh #006,10500.0,HỒNG HÀ,134,4.5,184,Vở Học Sinh,2.0,tier_2_low,2
+228,110,Vở tập học sinh #007,4900.0,HỒNG HÀ,144,4.1,109,Vở Học Sinh,2.0,tier_1_budget,2
+229,110,Vở tập học sinh #008,18000.0,HỒNG HÀ,67,4.7,99,Vở Học Sinh,2.0,tier_3_mid,2
+230,110,Vở tập học sinh #009,11700.0,HỒNG HÀ,106,4.7,230,Vở Học Sinh,2.0,tier_2_low,2
+231,110,Vở tập học sinh #010,9900.0,HỒNG HÀ,100,4.8,91,Vở Học Sinh,2.0,tier_2_low,2
+232,110,Vở tập học sinh #011,13300.0,HỒNG HÀ,24,3.7,255,Vở Học Sinh,2.0,tier_2_low,2
+233,110,Vở tập học sinh #012,13300.0,HỒNG HÀ,99,4.1,155,Vở Học Sinh,2.0,tier_2_low,2
+234,110,Vở tập học sinh #013,5600.0,HỒNG HÀ,4,4.8,119,Vở Học Sinh,2.0,tier_2_low,2
+235,111,Bút máy nét hoa #001,37000.0,HỒNG HÀ,126,3.4,2,Bút Học Sinh,2.0,tier_3_mid,2
+236,111,Bút máy nét hoa #002,26800.0,HỒNG HÀ,63,3.0,57,Bút Học Sinh,2.0,tier_3_mid,2
+237,111,Bút máy nét hoa #003,36200.0,HỒNG HÀ,185,3.9,126,Bút Học Sinh,2.0,tier_3_mid,2
+238,111,Bút máy nét hoa #004,25700.0,HỒNG HÀ,28,3.0,179,Bút Học Sinh,2.0,tier_3_mid,2
+239,111,Bút máy nét hoa #005,29500.0,HỒNG HÀ,55,4.4,157,Bút Học Sinh,2.0,tier_3_mid,2
+240,111,Bút máy nét hoa #006,37100.0,HỒNG HÀ,142,4.2,294,Bút Học Sinh,2.0,tier_3_mid,2
+241,111,Bút máy nét hoa #007,45700.0,HỒNG HÀ,95,4.5,195,Bút Học Sinh,2.0,tier_3_mid,2
+242,111,Bút máy nét hoa #008,46600.0,HỒNG HÀ,103,4.9,216,Bút Học Sinh,2.0,tier_3_mid,2
+243,111,Bút máy nét hoa #009,36800.0,HỒNG HÀ,156,4.7,22,Bút Học Sinh,2.0,tier_3_mid,2
+244,111,Bút máy nét hoa #010,18900.0,HỒNG HÀ,101,3.9,219,Bút Học Sinh,2.0,tier_3_mid,2
+245,111,Bút máy nét hoa #011,37700.0,HỒNG HÀ,110,4.3,125,Bút Học Sinh,2.0,tier_3_mid,2
+246,111,Bút máy nét hoa #012,48900.0,HỒNG HÀ,21,3.6,295,Bút Học Sinh,2.0,tier_3_mid,2
+247,111,Bút máy nét hoa #013,43700.0,HỒNG HÀ,146,4.5,191,Bút Học Sinh,2.0,tier_3_mid,2
+248,112,Thước kẻ #001,10100.0,HỒNG HÀ,0,3.1,37,Dụng cụ học tập,2.0,tier_2_low,2
+249,112,Thước kẻ #002,12600.0,HỒNG HÀ,155,4.0,262,Dụng cụ học tập,2.0,tier_2_low,2
+250,112,Thước kẻ #003,19700.0,HỒNG HÀ,171,5.0,139,Dụng cụ học tập,2.0,tier_3_mid,2
+251,112,Thước kẻ #004,8600.0,HỒNG HÀ,82,4.6,194,Dụng cụ học tập,2.0,tier_2_low,2
+252,112,Thước kẻ #005,6200.0,HỒNG HÀ,44,4.6,166,Dụng cụ học tập,2.0,tier_2_low,2
+253,112,Thước kẻ #006,8900.0,HỒNG HÀ,184,4.6,71,Dụng cụ học tập,2.0,tier_2_low,2
+254,112,Thước kẻ #007,5500.0,HỒNG HÀ,11,3.1,111,Dụng cụ học tập,2.0,tier_2_low,2
+255,112,Thước kẻ #008,10500.0,HỒNG HÀ,21,4.4,228,Dụng cụ học tập,2.0,tier_2_low,2
+256,112,Thước kẻ #009,15600.0,HỒNG HÀ,131,4.7,232,Dụng cụ học tập,2.0,tier_3_mid,2
+257,112,Thước kẻ #010,16000.0,HỒNG HÀ,147,4.6,114,Dụng cụ học tập,2.0,tier_3_mid,2
+258,112,Thước kẻ #011,5700.0,HỒNG HÀ,181,4.2,70,Dụng cụ học tập,2.0,tier_2_low,2
+259,112,Thước kẻ #012,8500.0,HỒNG HÀ,171,3.0,285,Dụng cụ học tập,2.0,tier_2_low,2
+260,112,Thước kẻ #013,12700.0,HỒNG HÀ,52,3.1,203,Dụng cụ học tập,2.0,tier_2_low,2
+261,112,Compa học sinh #001,28900.0,HỒNG HÀ,80,4.8,183,Dụng cụ học tập,2.0,tier_3_mid,2
+262,112,Compa học sinh #002,26700.0,HỒNG HÀ,50,4.7,71,Dụng cụ học tập,2.0,tier_3_mid,2
+263,112,Compa học sinh #003,23100.0,HỒNG HÀ,69,4.7,270,Dụng cụ học tập,2.0,tier_3_mid,2
+264,112,Compa học sinh #004,17400.0,HỒNG HÀ,141,3.8,177,Dụng cụ học tập,2.0,tier_3_mid,2
+265,112,Compa học sinh #005,12800.0,HỒNG HÀ,54,4.8,259,Dụng cụ học tập,2.0,tier_2_low,2
+266,112,Compa học sinh #006,14600.0,HỒNG HÀ,135,3.7,25,Dụng cụ học tập,2.0,tier_2_low,2
+267,112,Compa học sinh #007,21200.0,HỒNG HÀ,143,4.6,160,Dụng cụ học tập,2.0,tier_3_mid,2
+268,112,Compa học sinh #008,34900.0,HỒNG HÀ,127,3.8,88,Dụng cụ học tập,2.0,tier_3_mid,2
+269,112,Compa học sinh #009,23300.0,HỒNG HÀ,27,4.1,56,Dụng cụ học tập,2.0,tier_3_mid,2
+270,112,Compa học sinh #010,34900.0,HỒNG HÀ,171,4.2,210,Dụng cụ học tập,2.0,tier_3_mid,2
+271,112,Compa học sinh #011,11500.0,HỒNG HÀ,78,4.8,65,Dụng cụ học tập,2.0,tier_2_low,2
+272,112,Compa học sinh #012,22400.0,HỒNG HÀ,68,3.7,40,Dụng cụ học tập,2.0,tier_3_mid,2
+273,112,Compa học sinh #013,12000.0,HỒNG HÀ,13,3.4,166,Dụng cụ học tập,2.0,tier_2_low,2
+274,113,Màu nước học sinh #001,16100.0,HỒNG HÀ,60,4.3,135,Họa Phẩm,2.0,tier_3_mid,2
+275,113,Màu nước học sinh #002,72200.0,HỒNG HÀ,68,3.8,266,Họa Phẩm,2.0,tier_4_high,2
+276,113,Màu nước học sinh #003,77300.0,HỒNG HÀ,192,4.1,225,Họa Phẩm,2.0,tier_4_high,2
+277,113,Màu nước học sinh #004,78700.0,HỒNG HÀ,56,4.8,115,Họa Phẩm,2.0,tier_4_high,2
+278,113,Màu nước học sinh #005,30200.0,HỒNG HÀ,112,4.8,97,Họa Phẩm,2.0,tier_3_mid,2
+279,113,Màu nước học sinh #006,34800.0,HỒNG HÀ,105,4.5,64,Họa Phẩm,2.0,tier_3_mid,2
+280,113,Màu nước học sinh #007,53300.0,HỒNG HÀ,123,3.6,196,Họa Phẩm,2.0,tier_4_high,2
+281,113,Màu nước học sinh #008,70500.0,HỒNG HÀ,48,3.6,53,Họa Phẩm,2.0,tier_4_high,2
+282,113,Màu nước học sinh #009,25100.0,HỒNG HÀ,69,3.6,262,Họa Phẩm,2.0,tier_3_mid,2
+283,113,Màu nước học sinh #010,18900.0,HỒNG HÀ,112,4.6,175,Họa Phẩm,2.0,tier_3_mid,2
+284,113,Màu nước học sinh #011,65900.0,HỒNG HÀ,126,4.0,131,Họa Phẩm,2.0,tier_4_high,2
+285,113,Màu nước học sinh #012,76700.0,HỒNG HÀ,198,4.3,76,Họa Phẩm,2.0,tier_4_high,2
+286,113,Màu nước học sinh #013,67900.0,HỒNG HÀ,134,4.6,270,Họa Phẩm,2.0,tier_4_high,2
+287,113,Màu sáp #001,38800.0,HỒNG HÀ,37,4.1,95,Họa Phẩm,2.0,tier_3_mid,2
+288,113,Màu sáp #002,24000.0,HỒNG HÀ,85,4.9,195,Họa Phẩm,2.0,tier_3_mid,2
+289,113,Màu sáp #003,51100.0,HỒNG HÀ,102,3.9,41,Họa Phẩm,2.0,tier_4_high,2
+290,113,Màu sáp #004,21400.0,HỒNG HÀ,187,3.2,287,Họa Phẩm,2.0,tier_3_mid,2
+291,113,Màu sáp #005,31700.0,HỒNG HÀ,8,3.5,171,Họa Phẩm,2.0,tier_3_mid,2
+292,113,Màu sáp #006,22600.0,HỒNG HÀ,196,4.0,136,Họa Phẩm,2.0,tier_3_mid,2
+293,113,Màu sáp #007,51600.0,HỒNG HÀ,62,3.1,255,Họa Phẩm,2.0,tier_4_high,2
+294,113,Màu sáp #008,24400.0,HỒNG HÀ,127,3.1,115,Họa Phẩm,2.0,tier_3_mid,2
+295,113,Màu sáp #009,55900.0,HỒNG HÀ,139,3.4,293,Họa Phẩm,2.0,tier_4_high,2
+296,113,Màu sáp #010,32000.0,HỒNG HÀ,98,3.8,118,Họa Phẩm,2.0,tier_3_mid,2
+297,113,Màu sáp #011,26000.0,HỒNG HÀ,0,3.2,124,Họa Phẩm,2.0,tier_3_mid,2
+298,113,Màu sáp #012,54500.0,HỒNG HÀ,32,4.0,0,Họa Phẩm,2.0,tier_4_high,2
+299,113,Màu sáp #013,30900.0,HỒNG HÀ,97,3.7,123,Họa Phẩm,2.0,tier_3_mid,2
+300,114,Sách thiếu nhi song ngữ #001,51500.0,HỒNG HÀ,110,4.7,234,Sách thiếu nhi,2.0,tier_4_high,2
+301,114,Sách thiếu nhi song ngữ #002,56400.0,HỒNG HÀ,52,3.6,179,Sách thiếu nhi,2.0,tier_4_high,2
+302,114,Sách thiếu nhi song ngữ #003,42100.0,HỒNG HÀ,182,4.4,143,Sách thiếu nhi,2.0,tier_3_mid,2
+303,114,Sách thiếu nhi song ngữ #004,46600.0,HỒNG HÀ,45,3.7,74,Sách thiếu nhi,2.0,tier_3_mid,2
+304,114,Sách thiếu nhi song ngữ #005,76500.0,HỒNG HÀ,96,3.9,14,Sách thiếu nhi,2.0,tier_4_high,2
+305,114,Sách thiếu nhi song ngữ #006,73100.0,HỒNG HÀ,142,3.3,181,Sách thiếu nhi,2.0,tier_4_high,2
+306,114,Sách thiếu nhi song ngữ #007,32300.0,HỒNG HÀ,63,4.8,41,Sách thiếu nhi,2.0,tier_3_mid,2
+307,114,Sách thiếu nhi song ngữ #008,34400.0,HỒNG HÀ,1,3.4,244,Sách thiếu nhi,2.0,tier_3_mid,2
+308,114,Sách thiếu nhi song ngữ #009,31500.0,HỒNG HÀ,30,4.2,33,Sách thiếu nhi,2.0,tier_3_mid,2
+309,114,Sách thiếu nhi song ngữ #010,53700.0,HỒNG HÀ,48,4.1,69,Sách thiếu nhi,2.0,tier_4_high,2
+310,114,Sách thiếu nhi song ngữ #011,59500.0,HỒNG HÀ,137,3.0,254,Sách thiếu nhi,2.0,tier_4_high,2
+311,114,Sách thiếu nhi song ngữ #012,44000.0,HỒNG HÀ,170,4.2,137,Sách thiếu nhi,2.0,tier_3_mid,2
+312,114,Sách thiếu nhi song ngữ #013,38100.0,HỒNG HÀ,179,4.7,231,Sách thiếu nhi,2.0,tier_3_mid,2
+313,115,Balo học sinh #001,222700.0,HỒNG HÀ,50,4.8,167,Balo - Túi Cặp,2.0,tier_5_premium,2
+314,115,Balo học sinh #002,263600.0,HỒNG HÀ,193,5.0,181,Balo - Túi Cặp,2.0,tier_5_premium,2
+315,115,Balo học sinh #003,169800.0,HỒNG HÀ,72,4.6,44,Balo - Túi Cặp,2.0,tier_5_premium,2
+316,115,Balo học sinh #004,229500.0,HỒNG HÀ,109,4.2,239,Balo - Túi Cặp,2.0,tier_5_premium,2
+317,115,Balo học sinh #005,224100.0,HỒNG HÀ,43,3.8,190,Balo - Túi Cặp,2.0,tier_5_premium,2
+318,115,Balo học sinh #006,229400.0,HỒNG HÀ,164,3.1,23,Balo - Túi Cặp,2.0,tier_5_premium,2
+319,115,Balo học sinh #007,333900.0,HỒNG HÀ,69,3.0,210,Balo - Túi Cặp,2.0,tier_5_premium,2
+320,115,Balo học sinh #008,191300.0,HỒNG HÀ,131,4.4,217,Balo - Túi Cặp,2.0,tier_5_premium,2
+321,115,Balo học sinh #009,225300.0,HỒNG HÀ,147,3.6,37,Balo - Túi Cặp,2.0,tier_5_premium,2
+322,115,Balo học sinh #010,372500.0,HỒNG HÀ,29,3.3,178,Balo - Túi Cặp,2.0,tier_5_premium,2
+323,115,Balo học sinh #011,344100.0,HỒNG HÀ,28,4.4,18,Balo - Túi Cặp,2.0,tier_5_premium,2
+324,115,Balo học sinh #012,193200.0,HỒNG HÀ,158,5.0,152,Balo - Túi Cặp,2.0,tier_5_premium,2
+325,115,Balo học sinh #013,216200.0,HỒNG HÀ,0,3.0,166,Balo - Túi Cặp,2.0,tier_5_premium,2
+326,153,Truyện tranh thiếu nhi #001,59700.0,NXB,115,3.3,175,Sách thiếu nhi,3.0,tier_4_high,2
+327,153,Truyện tranh thiếu nhi #002,45000.0,NXB,179,4.8,124,Sách thiếu nhi,3.0,tier_3_mid,2
+328,153,Truyện tranh thiếu nhi #003,43700.0,NXB,33,3.5,186,Sách thiếu nhi,3.0,tier_3_mid,2
+329,153,Truyện tranh thiếu nhi #004,50200.0,NXB,10,4.2,39,Sách thiếu nhi,3.0,tier_4_high,2
+330,153,Truyện tranh thiếu nhi #005,35300.0,NXB,68,4.7,199,Sách thiếu nhi,3.0,tier_3_mid,2
+331,153,Truyện tranh thiếu nhi #006,31600.0,NXB,3,4.2,46,Sách thiếu nhi,3.0,tier_3_mid,2
+332,153,Truyện tranh thiếu nhi #007,33000.0,NXB,169,3.5,262,Sách thiếu nhi,3.0,tier_3_mid,2
+333,153,Truyện tranh thiếu nhi #008,46600.0,NXB,122,4.1,157,Sách thiếu nhi,3.0,tier_3_mid,2
+334,153,Truyện tranh thiếu nhi #009,38800.0,NXB,150,4.5,203,Sách thiếu nhi,3.0,tier_3_mid,2
+335,153,Truyện tranh thiếu nhi #010,51700.0,NXB,113,4.5,215,Sách thiếu nhi,3.0,tier_4_high,2
+336,153,Truyện tranh thiếu nhi #011,59400.0,NXB,29,4.0,125,Sách thiếu nhi,3.0,tier_4_high,2
+337,153,Truyện tranh thiếu nhi #012,57900.0,NXB,2,4.6,107,Sách thiếu nhi,3.0,tier_4_high,2
+338,153,Truyện tranh thiếu nhi #013,43200.0,NXB,85,3.2,122,Sách thiếu nhi,3.0,tier_3_mid,2
+339,154,Sách giáo khoa lớp #001,50800.0,NXB,177,3.8,48,Sách giáo khoa phổ thông,3.0,tier_4_high,2
+340,154,Sách giáo khoa lớp #002,47300.0,NXB,93,4.9,44,Sách giáo khoa phổ thông,3.0,tier_3_mid,2
+341,154,Sách giáo khoa lớp #003,30600.0,NXB,35,3.4,275,Sách giáo khoa phổ thông,3.0,tier_3_mid,2
+342,154,Sách giáo khoa lớp #004,54300.0,NXB,196,3.4,273,Sách giáo khoa phổ thông,3.0,tier_4_high,2
+343,154,Sách giáo khoa lớp #005,33700.0,NXB,93,4.5,193,Sách giáo khoa phổ thông,3.0,tier_3_mid,2
+344,154,Sách giáo khoa lớp #006,55100.0,NXB,129,4.0,113,Sách giáo khoa phổ thông,3.0,tier_4_high,2
+345,154,Sách giáo khoa lớp #007,23500.0,NXB,148,4.5,160,Sách giáo khoa phổ thông,3.0,tier_3_mid,2
+346,154,Sách giáo khoa lớp #008,51300.0,NXB,189,3.2,170,Sách giáo khoa phổ thông,3.0,tier_4_high,2
+347,154,Sách giáo khoa lớp #009,51100.0,NXB,180,4.7,258,Sách giáo khoa phổ thông,3.0,tier_4_high,2
+348,154,Sách giáo khoa lớp #010,51900.0,NXB,100,3.4,29,Sách giáo khoa phổ thông,3.0,tier_4_high,2
+349,154,Sách giáo khoa lớp #011,37200.0,NXB,148,3.0,63,Sách giáo khoa phổ thông,3.0,tier_3_mid,2
+350,154,Sách giáo khoa lớp #012,59100.0,NXB,197,4.4,113,Sách giáo khoa phổ thông,3.0,tier_4_high,2
+351,154,Sách giáo khoa lớp #013,57200.0,NXB,177,3.8,187,Sách giáo khoa phổ thông,3.0,tier_4_high,2
+352,156,Sách tham khảo toán #001,65500.0,NXB,69,4.2,182,Sách tham khảo,3.0,tier_4_high,2
+353,156,Sách tham khảo toán #002,70700.0,NXB,81,4.2,172,Sách tham khảo,3.0,tier_4_high,2
+354,156,Sách tham khảo toán #003,114800.0,NXB,100,3.4,140,Sách tham khảo,3.0,tier_4_high,2
+355,156,Sách tham khảo toán #004,67000.0,NXB,75,3.8,230,Sách tham khảo,3.0,tier_4_high,2
+356,156,Sách tham khảo toán #005,50400.0,NXB,66,4.4,48,Sách tham khảo,3.0,tier_4_high,2
+357,156,Sách tham khảo toán #006,43700.0,NXB,67,4.9,218,Sách tham khảo,3.0,tier_3_mid,2
+358,156,Sách tham khảo toán #007,59400.0,NXB,39,4.5,29,Sách tham khảo,3.0,tier_4_high,2
+359,156,Sách tham khảo toán #008,86700.0,NXB,176,3.6,143,Sách tham khảo,3.0,tier_4_high,2
+360,156,Sách tham khảo toán #009,56100.0,NXB,195,4.0,55,Sách tham khảo,3.0,tier_4_high,2
+361,156,Sách tham khảo toán #010,44500.0,NXB,93,3.5,38,Sách tham khảo,3.0,tier_3_mid,2
+362,156,Sách tham khảo toán #011,43600.0,NXB,1,4.9,144,Sách tham khảo,3.0,tier_3_mid,2
+363,156,Sách tham khảo toán #012,59500.0,NXB,130,4.0,265,Sách tham khảo,3.0,tier_4_high,2
+364,156,Sách tham khảo toán #013,48800.0,NXB,46,3.6,75,Sách tham khảo,3.0,tier_3_mid,2
+365,158,Sách kỹ năng sống #001,77800.0,NXB,152,4.8,231,Sách kỹ năng sống,3.0,tier_4_high,2
+366,158,Sách kỹ năng sống #002,139600.0,NXB,21,5.0,295,Sách kỹ năng sống,3.0,tier_4_high,2
+367,158,Sách kỹ năng sống #003,82200.0,NXB,190,3.1,123,Sách kỹ năng sống,3.0,tier_4_high,2
+368,158,Sách kỹ năng sống #004,59400.0,NXB,188,4.1,91,Sách kỹ năng sống,3.0,tier_4_high,2
+369,158,Sách kỹ năng sống #005,89600.0,NXB,19,4.7,222,Sách kỹ năng sống,3.0,tier_4_high,2
+370,158,Sách kỹ năng sống #006,109700.0,NXB,80,3.3,162,Sách kỹ năng sống,3.0,tier_4_high,2
+371,158,Sách kỹ năng sống #007,53500.0,NXB,50,3.3,32,Sách kỹ năng sống,3.0,tier_4_high,2
+372,158,Sách kỹ năng sống #008,134400.0,NXB,74,4.5,175,Sách kỹ năng sống,3.0,tier_4_high,2
+373,158,Sách kỹ năng sống #009,122600.0,NXB,59,3.7,250,Sách kỹ năng sống,3.0,tier_4_high,2
+374,158,Sách kỹ năng sống #010,87500.0,NXB,22,4.5,228,Sách kỹ năng sống,3.0,tier_4_high,2
+375,158,Sách kỹ năng sống #011,49500.0,NXB,41,4.9,122,Sách kỹ năng sống,3.0,tier_3_mid,2
+376,158,Sách kỹ năng sống #012,57600.0,NXB,46,3.2,268,Sách kỹ năng sống,3.0,tier_4_high,2
+377,158,Sách kỹ năng sống #013,85400.0,NXB,52,4.7,185,Sách kỹ năng sống,3.0,tier_4_high,2
